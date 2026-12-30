@@ -21,6 +21,21 @@ npx skills add sosa7475/agility-agent-skills --skill agility-recall
 
 Replace `agility-recall` with the name of another plugin folder to install a different workflow. The skill provides instructions. The matching MCP connection supplies tools. In Cursor, use the matching plugin folder with its own manifest and MCP configuration.
 
+## Gemini CLI
+
+Install the extension to register all five hosted servers. Gemini can contact each endpoint for discovery. Authorize only the products you intend to use.
+
+```sh
+gemini extensions install https://github.com/sosa7475/agility-agent-skills
+gemini extensions list
+```
+
+Restart Gemini CLI and use `/mcp` to inspect connections. To remove the extension, run `gemini extensions uninstall agility-agent-skills`. Revoke any remaining OAuth grants in Agility.
+
+## Single-product setup
+
+For one product in Gemini CLI or Cline, open its guide in the table above and follow the client-specific instructions. Avoid installing both the bundle and an individual connection for the same endpoint.
+
 ## Access and privacy
 
 Each plugin contains instructions, a logo and a public endpoint. OAuth takes place in your host. Review scopes, start with read access and keep credentials out of prompts, issues and configuration files. Only connect accounts you are authorized to use. Disconnect in your host and revoke access in Agility when finished.

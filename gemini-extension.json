@@ -1,0 +1,32 @@
+{
+  "name": "agility-agent-skills",
+  "version": "0.1.0",
+  "description": "Track agent time, manage contacts, retrieve project decisions, organize tasks and exchange handoffs using five independently authorized Agility MCP servers.",
+  "mcpServers": {
+    "agility-agent-crm": {
+      "url": "https://agilityos.co/api/mcp/agility-contacts/mcp",
+      "type": "http",
+      "trust": false
+    },
+    "agility-agent-time": {
+      "url": "https://agilityos.co/api/mcp/agility-time-clock/mcp",
+      "type": "http",
+      "trust": false
+    },
+    "agility-pipeline": {
+      "url": "https://agilityos.co/api/mcp/agility-pipeline/mcp",
+      "type": "http",
+      "trust": false
+    },
+    "agility-recall": {
+      "url": "https://agilityos.co/api/mcp/agility-memory/mcp",
+      "type": "http",
+      "trust": false
+    },
+    "agility-relay": {
+      "url": "https://agilityos.co/api/mcp/agility-relay/mcp",
+      "type": "http",
+      "trust": false
+    }
+  }
+}
