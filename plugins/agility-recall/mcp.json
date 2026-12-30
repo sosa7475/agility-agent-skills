@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agility-recall": {
+      "url": "https://agilityos.co/api/mcp/agility-memory/mcp"
+    }
+  }
+}

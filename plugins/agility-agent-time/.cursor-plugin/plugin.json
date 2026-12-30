@@ -1,0 +1,15 @@
+{
+  "name": "agility-agent-time",
+  "displayName": "Agility Agent Time",
+  "version": "0.1.0",
+  "description": "Track AI task duration, human review time and handoffs. Compare effort across projects and models.",
+  "author": {
+    "name": "Agility Automations"
+  },
+  "logo": "assets/time-clock.svg",
+  "keywords": [
+    "time-tracking",
+    "agility",
+    "mcp"
+  ]
+}

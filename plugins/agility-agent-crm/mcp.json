@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agility-agent-crm": {
+      "url": "https://agilityos.co/api/mcp/agility-contacts/mcp"
+    }
+  }
+}

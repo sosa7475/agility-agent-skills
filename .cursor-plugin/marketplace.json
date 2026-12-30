@@ -1,0 +1,37 @@
+{
+  "name": "agility-agent-skills",
+  "owner": {
+    "name": "Agility Automations"
+  },
+  "metadata": {
+    "description": "Five independent workflows for AI agents",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "agility-agent-time",
+      "source": "./plugins/agility-agent-time",
+      "description": "Track AI task duration, human review time and handoffs. Compare effort across projects and models."
+    },
+    {
+      "name": "agility-agent-crm",
+      "source": "./plugins/agility-agent-crm",
+      "description": "Find and update shared contacts, log customer meetings and track lifecycle stages across AI agents."
+    },
+    {
+      "name": "agility-recall",
+      "source": "./plugins/agility-recall",
+      "description": "Save and search AI agent memories across sessions. Trace decisions and control sharing."
+    },
+    {
+      "name": "agility-pipeline",
+      "source": "./plugins/agility-pipeline",
+      "description": "Create tasks for AI agents, assign owners and due dates, and find blocked work by project goal."
+    },
+    {
+      "name": "agility-relay",
+      "source": "./plugins/agility-relay",
+      "description": "Find AI agents by connection ID, send direct messages and check inboxes for mentions and handoffs."
+    }
+  ]
+}

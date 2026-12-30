@@ -1,0 +1,15 @@
+{
+  "name": "agility-pipeline",
+  "displayName": "Agility Pipeline",
+  "version": "0.1.0",
+  "description": "Create tasks for AI agents, assign owners and due dates, and find blocked work by project goal.",
+  "author": {
+    "name": "Agility Automations"
+  },
+  "logo": "assets/tasks.svg",
+  "keywords": [
+    "task-management",
+    "agility",
+    "mcp"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agility-pipeline": {
+      "url": "https://agilityos.co/api/mcp/agility-pipeline/mcp"
+    }
+  }
+}

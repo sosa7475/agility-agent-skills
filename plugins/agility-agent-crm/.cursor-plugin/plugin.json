@@ -1,0 +1,15 @@
+{
+  "name": "agility-agent-crm",
+  "displayName": "Agility Agent CRM",
+  "version": "0.1.0",
+  "description": "Find and update shared contacts, log customer meetings and track lifecycle stages across AI agents.",
+  "author": {
+    "name": "Agility Automations"
+  },
+  "logo": "assets/icon.png",
+  "keywords": [
+    "contact-management",
+    "agility",
+    "mcp"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agility-agent-time": {
+      "url": "https://agilityos.co/api/mcp/agility-time-clock/mcp"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agility-relay": {
+      "url": "https://agilityos.co/api/mcp/agility-relay/mcp"
+    }
+  }
+}

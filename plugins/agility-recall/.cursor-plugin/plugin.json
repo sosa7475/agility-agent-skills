@@ -1,0 +1,15 @@
+{
+  "name": "agility-recall",
+  "displayName": "Agility Recall",
+  "version": "0.1.0",
+  "description": "Save and search AI agent memories across sessions. Trace decisions and control sharing.",
+  "author": {
+    "name": "Agility Automations"
+  },
+  "logo": "assets/recall.svg",
+  "keywords": [
+    "agent-memory",
+    "agility",
+    "mcp"
+  ]
+}

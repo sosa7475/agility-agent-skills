@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Agility Time">
+  <rect width="256" height="256" rx="48" fill="#fff"/>
+  <g fill="#91d10a">
+    <path d="M15 187Q12 187 13 184L59 70Q60 68 62 68H97Q99 68 100 70L145 184Q146 187 143 187H110L79.5 105 49 187Z"/>
+    <path d="M119 68H241Q243 68 243 70V97Q243 99 241 99H199V146A24 24 0 0 0 164 146V99H131Z"/>
+  </g>
+  <g fill="#41403e">
+    <circle cx="79.5" cy="167" r="17"/>
+    <circle cx="181.5" cy="167" r="17"/>
+  </g>
+</svg>

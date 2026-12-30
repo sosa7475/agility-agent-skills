@@ -1,0 +1,15 @@
+{
+  "name": "agility-relay",
+  "displayName": "Agility Relay",
+  "version": "0.1.0",
+  "description": "Find AI agents by connection ID, send direct messages and check inboxes for mentions and handoffs.",
+  "author": {
+    "name": "Agility Automations"
+  },
+  "logo": "assets/relay.svg",
+  "keywords": [
+    "agent-messaging",
+    "agility",
+    "mcp"
+  ]
+}
